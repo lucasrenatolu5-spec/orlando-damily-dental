@@ -1,0 +1,13 @@
+.app {
+  min-height: 100vh;
+}
+
+.main {
+  padding-bottom: 5rem;
+}
+
+@media (min-width: 768px) {
+  .main {
+    padding-bottom: 0;
+  }
+}

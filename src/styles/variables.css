@@ -1,0 +1,93 @@
+:root {
+  /* Colors — Aura Dental System */
+  --color-surface: #fbf8fa;
+  --color-surface-dim: #dcd9db;
+  --color-surface-bright: #fbf8fa;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-low: #f5f3f4;
+  --color-surface-container: #f0edef;
+  --color-surface-container-high: #eae7e9;
+  --color-surface-container-highest: #e4e2e3;
+  --color-on-surface: #1b1b1d;
+  --color-on-surface-variant: #45474c;
+  --color-inverse-surface: #303032;
+  --color-inverse-on-surface: #f3f0f2;
+  --color-outline: #75777d;
+  --color-outline-variant: #c5c6cd;
+
+  --color-primary: #091426;
+  --color-on-primary: #ffffff;
+  --color-primary-container: #1e293b;
+  --color-on-primary-container: #8590a6;
+
+  --color-secondary: #515f74;
+  --color-on-secondary: #ffffff;
+  --color-secondary-container: #d5e3fc;
+  --color-on-secondary-container: #57657a;
+
+  --color-tertiary: #735c00;
+  --color-on-tertiary: #ffffff;
+  --color-tertiary-container: #cca830;
+  --color-on-tertiary-container: #4f3e00;
+  --color-tertiary-fixed: #ffe088;
+  --color-tertiary-fixed-dim: #e9c349;
+
+  --color-error: #ba1a1a;
+  --color-background: #fbf8fa;
+  --color-on-background: #1b1b1d;
+
+  /* Typography */
+  --font-family: 'Plus Jakarta Sans', sans-serif;
+
+  --text-display-lg-size: 64px;
+  --text-display-lg-leading: 72px;
+  --text-display-lg-tracking: -0.02em;
+
+  --text-headline-xl-size: 48px;
+  --text-headline-xl-leading: 56px;
+  --text-headline-xl-tracking: -0.01em;
+
+  --text-headline-lg-size: 32px;
+  --text-headline-lg-leading: 40px;
+  --text-headline-lg-tracking: -0.01em;
+
+  --text-headline-lg-mobile-size: 28px;
+  --text-headline-lg-mobile-leading: 36px;
+  --text-headline-lg-mobile-tracking: -0.01em;
+
+  --text-body-lg-size: 18px;
+  --text-body-lg-leading: 32px;
+  --text-body-lg-tracking: 0.01em;
+
+  --text-body-md-size: 16px;
+  --text-body-md-leading: 28px;
+  --text-body-md-tracking: 0.01em;
+
+  --text-label-md-size: 14px;
+  --text-label-md-leading: 20px;
+  --text-label-md-tracking: 0.05em;
+
+  /* Radius */
+  --radius-sm: 0.25rem;
+  --radius-default: 0.5rem;
+  --radius-md: 0.75rem;
+  --radius-lg: 1rem;
+  --radius-xl: 1.5rem;
+  --radius-full: 9999px;
+
+  /* Spacing */
+  --container-max: 1280px;
+  --gutter: 24px;
+  --margin-desktop: 64px;
+  --margin-mobile: 20px;
+  --stack-sm: 8px;
+  --stack-md: 16px;
+  --stack-lg: 32px;
+  --section-padding: 120px;
+  --section-padding-mobile: 72px;
+
+  /* Elevation */
+  --shadow-layer-1: 0 20px 40px -10px rgba(30, 41, 59, 0.08);
+  --shadow-layer-2: 0 25px 60px -12px rgba(30, 41, 59, 0.18);
+  --glass-blur: blur(20px);
+}

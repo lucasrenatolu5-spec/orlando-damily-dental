@@ -1,0 +1,25 @@
+.wrapper {
+  margin-bottom: 4rem;
+  max-width: 640px;
+}
+
+.center {
+  margin-inline: auto;
+  text-align: center;
+}
+
+.title {
+  font-size: clamp(28px, 4vw, var(--text-headline-xl-size));
+  line-height: clamp(36px, 4.5vw, var(--text-headline-xl-leading));
+  letter-spacing: var(--text-headline-xl-tracking);
+  font-weight: 700;
+  color: var(--color-primary);
+  margin-bottom: 1rem;
+}
+
+.description {
+  font-size: var(--text-body-lg-size);
+  line-height: var(--text-body-lg-leading);
+  letter-spacing: var(--text-body-lg-tracking);
+  color: var(--color-on-surface-variant);
+}
